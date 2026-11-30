@@ -5,9 +5,8 @@
     "time": "Time placeholder",
     "location": "Location placeholder",
     "description": "Add meeting details, speakers, accessibility information, and anything attendees should bring.",
-    "link": "",
     "featured": true,
-    "active": false
+    "active": true
   },
   {
     "title": "Community Event",
@@ -15,7 +14,6 @@
     "time": "Time placeholder",
     "location": "Location placeholder",
     "description": "Use this space for a fair, volunteer day, candidate event, or other community gathering.",
-    "link": "",
     "featured": false,
     "active": false
   }
