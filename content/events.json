@@ -15,6 +15,6 @@
     "location": "Location placeholder",
     "description": "Use this space for a fair, volunteer day, candidate event, or other community gathering.",
     "featured": false,
-    "active": false
+    "active": true
   }
 ]
