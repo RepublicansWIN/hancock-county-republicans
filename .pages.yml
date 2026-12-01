@@ -173,3 +173,115 @@ content:
       - { name: headline, type: string }
       - { name: introduction, type: text }
       - { name: responseNote, label: Response note, type: text }
+  - name: wording
+    label: Labels and appearance
+    type: file
+    path: content/wording.json
+    format: json
+    operations: { delete: false }
+    fields:
+      - { name: site_shell__hancock_county_maine, label: "site shell - hancock county maine", type: string }
+      - { name: site_shell__hc, label: "site shell - hc", type: string }
+      - { name: site_shell__hancock_county, label: "site shell - hancock county", type: string }
+      - { name: site_shell__republican_committee, label: "site shell - republican committee", type: string }
+      - { name: site_shell__home, label: "site shell - home", type: string }
+      - { name: site_shell__candidates, label: "site shell - candidates", type: string }
+      - { name: site_shell__about, label: "site shell - about", type: string }
+      - { name: site_shell__get_involved, label: "site shell - get involved", type: string }
+      - { name: site_shell__gallery, label: "site shell - gallery", type: string }
+      - { name: site_shell__events, label: "site shell - events", type: string }
+      - { name: site_shell__volunteer, label: "site shell - volunteer", type: string }
+      - { name: site_shell__donate, label: "site shell - donate", type: string }
+      - { name: site_shell__contact, label: "site shell - contact", type: string }
+      - { name: site_shell__facebook, label: "site shell - facebook", type: string }
+      - { name: site_shell__main_navigation, label: "site shell - main navigation", type: string }
+      - { name: paypal_donate_button__donate_securely_with_paypal, label: "paypal donate button - donate securely with paypal", type: string }
+      - { name: home__from_the_committee, label: "home - from the committee", type: string }
+      - { name: home__latest_from, label: "home - latest from", type: string }
+      - { name: home__hancock_county, label: "home - hancock county", type: string }
+      - { name: home__news_meeting_reminders_and_updates_from_our_facebook_page, label: "home - news meeting reminders and updates from our facebook page", type: string }
+      - { name: home__follow_on_facebook, label: "home - follow on facebook", type: string }
+      - { name: home__support_our_work, label: "home - support our work", type: string }
+      - { name: home__f, label: "home - f", type: string }
+      - { name: home__hancock_county_republicans, label: "home - hancock county republicans", type: string }
+      - { name: home__live_facebook_updates, label: "home - live facebook updates", type: string }
+      - { name: home__live, label: "home - live", type: string }
+      - { name: home__view_all_updates_on_facebook, label: "home - view all updates on facebook", type: string }
+      - { name: home__get_involved, label: "home - get involved", type: string }
+      - { name: home__upcoming_events, label: "home - upcoming events", type: string }
+      - { name: home__hancock_county_downeast_maine, label: "home - hancock county downeast maine", type: string }
+      - { name: home__maine_s_hancock_county_gop, label: "home - maine s hancock county gop", type: string }
+      - { name: home__local_meetings_candidates_and_volunteer_opportunities, label: "home - local meetings candidates and volunteer opportunities", type: string }
+      - { name: home__serving_communities_throughout_hancock_county_maine, label: "home - serving communities throughout hancock county maine", type: string }
+      - { name: home__meet_the_candidates, label: "home - meet the candidates", type: string }
+      - { name: home__local_and_state_races, label: "home - local and state races", type: string }
+      - { name: home__meetings_events, label: "home - meetings events", type: string }
+      - { name: home__what_s_happening_in_hancock_county, label: "home - what s happening in hancock county", type: string }
+      - { name: home__volunteer, label: "home - volunteer", type: string }
+      - { name: home__find_a_practical_way_to_help, label: "home - find a practical way to help", type: string }
+      - { name: home__support_the_committee, label: "home - support the committee", type: string }
+      - { name: home__help_elect_republicans_in_hancock_county, label: "home - help elect republicans in hancock county", type: string }
+      - { name: home__your_contribution_helps_with_local_organizing_events_voter_outreach_and_can, label: "home - your contribution helps with local organizing events voter outreach and can", type: string }
+      - { name: home__contribute_securely_through_paypal, label: "home - contribute securely through paypal", type: string }
+      - { name: home__choose_your_amount_and_payment_method_on_paypal_s_secure_donation_page, label: "home - choose your amount and payment method on paypal s secure donation page", type: string }
+      - { name: home__volunteer_with_us, label: "home - volunteer with us", type: string }
+      - { name: home__maine_news, label: "home - maine news", type: string }
+      - { name: home__latest_from_the_maine_wire, label: "home - latest from the maine wire", type: string }
+      - { name: home__a_recent_maine_headline_from_the_maine_wire, label: "home - a recent maine headline from the maine wire", type: string }
+      - { name: home__read_at_the_maine_wire, label: "home - read at the maine wire", type: string }
+      - { name: home__latest_posts_from_hancock_county_republicans_on_facebook, label: "home - latest posts from hancock county republicans on facebook", type: string }
+      - { name: home__hancock_county_coastal_landscape, label: "home - hancock county coastal landscape", type: string }
+      - { name: home__hancock_county_maine, label: "home - hancock county maine", type: string }
+      - { name: home__ways_to_participate, label: "home - ways to participate", type: string }
+      - { name: about__purpose, label: "about - purpose", type: string }
+      - { name: about__committee_values, label: "about - committee values", type: string }
+      - { name: candidates__photo_coming_soon, label: "candidates - photo coming soon", type: string }
+      - { name: candidates__hancock_county_coverage, label: "candidates - hancock county coverage", type: string }
+      - { name: candidates__candidate_webpage, label: "candidates - candidate webpage", type: string }
+      - { name: candidates__email, label: "candidates - email", type: string }
+      - { name: candidates__facebook, label: "candidates - facebook", type: string }
+      - { name: candidates__2026_republican_nominees, label: "candidates - 2026 republican nominees", type: string }
+      - { name: candidates__2026_general_election, label: "candidates - 2026 general election", type: string }
+      - { name: candidates__republican_candidates_for_hancock_county, label: "candidates - republican candidates for hancock county", type: string }
+      - { name: candidates__meet_the_republican_nominees_on_hancock_county_ballots_from_governor_and_co, label: "candidates - meet the republican nominees on hancock county ballots from governor and co", type: string }
+      - { name: contact__committee_information, label: "contact - committee information", type: string }
+      - { name: contact__reach_the_committee, label: "contact - reach the committee", type: string }
+      - { name: contact__email, label: "contact - email", type: string }
+      - { name: contact__phone, label: "contact - phone", type: string }
+      - { name: contact__mail, label: "contact - mail", type: string }
+      - { name: contact__social, label: "contact - social", type: string }
+      - { name: contact__facebook, label: "contact - facebook", type: string }
+      - { name: contact__send_a_message, label: "contact - send a message", type: string }
+      - { name: contact__how_can_we_help, label: "contact - how can we help", type: string }
+      - { name: events__no_events_are_posted_yet, label: "events - no events are posted yet", type: string }
+      - { name: events__please_check_back_for_upcoming_committee_meetings_and_community_events, label: "events - please check back for upcoming committee meetings and community events", type: string }
+      - { name: events__event_details, label: "events - event details", type: string }
+      - { name: events__events, label: "events - events", type: string }
+      - { name: events__meetings_and_events_in_hancock_county, label: "events - meetings and events in hancock county", type: string }
+      - { name: events__committee_meetings_community_gatherings_candidate_events_and_volunteer_oppo, label: "events - committee meetings community gatherings candidate events and volunteer oppo", type: string }
+      - { name: gallery__photos_are_coming_soon, label: "gallery - photos are coming soon", type: string }
+      - { name: gallery__committee_and_community_photographs_will_be_posted_here, label: "gallery - committee and community photographs will be posted here", type: string }
+      - { name: thanks__what_happens_next, label: "thanks - what happens next", type: string }
+      - { name: thanks__we_ll_be_in_touch, label: "thanks - we ll be in touch", type: string }
+      - { name: thanks__someone_from_the_committee_will_review_your_message_and_respond_when_approp, label: "thanks - someone from the committee will review your message and respond when approp", type: string }
+      - { name: thanks__return_home, label: "thanks - return home", type: string }
+      - { name: thanks__message_sent, label: "thanks - message sent", type: string }
+      - { name: thanks__thank_you, label: "thanks - thank you", type: string }
+      - { name: thanks__your_message_has_been_sent_to_the_hancock_county_republican_committee, label: "thanks - your message has been sent to the hancock county republican committee", type: string }
+      - { name: volunteer__raise_your_hand, label: "volunteer - raise your hand", type: string }
+      - { name: volunteer__tell_us_how_you_d_like_to_help, label: "volunteer - tell us how you d like to help", type: string }
+      - { name: appearanceNavy, label: "appearanceNavy", type: string }
+      - { name: appearanceDeepNavy, label: "appearanceDeepNavy", type: string }
+      - { name: appearanceRed, label: "appearanceRed", type: string }
+      - { name: appearanceBackground, label: "appearanceBackground", type: string }
+      - { name: appearanceCream, label: "appearanceCream", type: string }
+      - { name: appearanceBodyFont, label: "appearanceBodyFont", type: string }
+      - { name: appearanceHeadingFont, label: "appearanceHeadingFont", type: string }
+      - { name: contact_form__online_messages_are_temporarily_unavailable, label: "contact form - online messages are temporarily unavailable", type: string }
+      - { name: contact_form__please_check_back_after_the_committee_contact_email_has_been_added, label: "contact form - please check back after the committee contact email has been added", type: string }
+      - { name: contact_form__name, label: "contact form - name", type: string }
+      - { name: contact_form__email, label: "contact form - email", type: string }
+      - { name: contact_form__how_would_you_like_to_help, label: "contact form - how would you like to help", type: string }
+      - { name: contact_form__message, label: "contact form - message", type: string }
+      - { name: contact_form__your_message_will_be_emailed_directly_to_the_committee, label: "contact form - your message will be emailed directly to the committee", type: string }
+      - { name: contact_form__events_candidate_support_outreach, label: "contact form - events candidate support outreach", type: string }
